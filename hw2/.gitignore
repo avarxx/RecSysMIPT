@@ -1,0 +1,14 @@
+# Данные, кеши, окружение и тяжёлые файлы не коммитим.
+# Основные правила — в корневом .gitignore.
+data/
+artifacts/
+.cache/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.log
+*.pt
+*.npz
+*.npy
