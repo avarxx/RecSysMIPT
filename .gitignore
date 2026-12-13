@@ -1,0 +1,16 @@
+# данные и артефакты (не коммитим)
+data/
+artifacts/
+.cache/
+.venv/
+venv/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+*.log
+
+# macOS
+.DS_Store
